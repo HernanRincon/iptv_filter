@@ -1,0 +1,24 @@
+# Configuración de IPTV Filter (formato YAML)
+iptv:
+  csv:
+    resource: canales_iptv_colombia_latam_deportes-v2.csv
+  output:
+    directory: src/main/resources/output_file
+    filename: canales_filtrados.m3u
+    available-channels-filename: canales_disponibles_iptv.csv
+  urls:
+    regions:
+      colombia: https://iptv-org.github.io/iptv/countries/co.m3u
+      latam: https://iptv-org.github.io/iptv/regions/latam.m3u
+    languages:
+      spanish: https://iptv-org.github.io/iptv/languages/spa.m3u
+    categories:
+      sports: https://iptv-org.github.io/iptv/categories/sports.m3u
+      general: https://iptv-org.github.io/iptv/categories/general.m3u
+      entertainment: https://iptv-org.github.io/iptv/categories/entertainment.m3u
+      movies: https://iptv-org.github.io/iptv/categories/movies.m3u
+      series: https://iptv-org.github.io/iptv/categories/series.m3u
+      kids: https://iptv-org.github.io/iptv/categories/kids.m3u
+      animation: https://iptv-org.github.io/iptv/categories/animation.m3u
+      news: https://iptv-org.github.io/iptv/categories/news.m3u
+      documentary: https://iptv-org.github.io/iptv/categories/documentary.m3u

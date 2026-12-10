@@ -1,0 +1,84 @@
+﻿Canal,Pais_Region,Categoria,Fuente_Lista_M3U,Notas
+Caracol TV,Colombia,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/co.m3u,Canal nacional principal de Colombia
+Canal RCN,Colombia,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/co.m3u,Canal nacional principal de Colombia
+Canal 1,Colombia,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/co.m3u,Televisión abierta nacional
+Señal Colombia,Colombia,Cultura / Deportes / Público,https://iptv-org.github.io/iptv/countries/co.m3u,Transmite ciclismo y eventos deportivos
+Canal Institucional,Colombia,Noticias / Público,https://iptv-org.github.io/iptv/countries/co.m3u,Señal pública nacional
+Noticias Caracol Ahora,Colombia,Noticias,https://iptv-org.github.io/iptv/countries/co.m3u,Señal informativa digital
+NTN24,Colombia / Latam,Noticias,https://iptv-org.github.io/iptv/countries/co.m3u,Noticias internacionales 24/7
+Cablenoticias,Colombia,Noticias,https://iptv-org.github.io/iptv/countries/co.m3u,Canal colombiano de noticias 24 horas
+Red+ (Claro),Colombia,Noticias / Variedades,https://iptv-org.github.io/iptv/countries/co.m3u,Actualidad y opinión en Colombia
+Teleantioquia,Colombia (Antioquia),Regional / General,https://iptv-org.github.io/iptv/countries/co.m3u,Canal regional líder en Antioquia
+Telemedellín,Colombia (Medellín),Regional / Local,https://iptv-org.github.io/iptv/countries/co.m3u,Señal local de Medellín y Valle de Aburrá
+Citytv,Colombia (Bogotá),Regional / Entretenimiento,https://iptv-org.github.io/iptv/countries/co.m3u,Canal local de Bogotá
+Canal Capital,Colombia (Bogotá),Regional / Público,https://iptv-org.github.io/iptv/countries/co.m3u,Televisión pública de Bogotá
+Telepacífico,Colombia (Pacífico),Regional / General,https://iptv-org.github.io/iptv/countries/co.m3u,Canal regional del suroccidente colombiano
+Telecaribe,Colombia (Caribe),Regional / Deportes,https://iptv-org.github.io/iptv/countries/co.m3u,Canal regional de la costa Caribe (béisbol/fútbol)
+Canal TRO,Colombia (Santanderes),Regional / General,https://iptv-org.github.io/iptv/countries/co.m3u,Televisión Regional del Oriente
+Telecafé,Colombia (Eje Cafetero),Regional / General,https://iptv-org.github.io/iptv/countries/co.m3u,Canal regional del Eje Cafetero
+Win Sports,Colombia,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Fútbol profesional colombiano (Liga BetPlay)
+Win Sports+,Colombia,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Señal premium del fútbol colombiano
+ESPN Colombia / Sur,Latam / Colombia,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,"Fútbol internacional, Champions, Libertadores"
+ESPN 2,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Eventos deportivos y programas de análisis
+ESPN 3,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,"Tenis, ciclismo, fútbol y motor"
+ESPN 4,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Ligas europeas y eventos en vivo
+Claro Sports,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,"Eventos olímpicos, motor, fútbol y polideportivo"
+TyC Sports,Argentina / Latam,Deportes,https://iptv-org.github.io/iptv/countries/ar.m3u,Fútbol argentino y selección
+TNT Sports,Argentina / Chile,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Fútbol sudamericano
+Fox Sports,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,"Fórmula 1, Libertadores y deportes varios"
+GolTV Latinoamérica,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Fútbol sudamericano e internacional
+Telefe,Argentina,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/ar.m3u,Canal líder de televisión abierta en Argentina
+El Trece,Argentina,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/ar.m3u,Televisión abierta argentina
+TN (Todo Noticias),Argentina,Noticias,https://iptv-org.github.io/iptv/countries/ar.m3u,Canal de noticias más visto de Argentina
+Las Estrellas,México,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/mx.m3u,Señal principal de Televisa
+Azteca Uno,México,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/mx.m3u,Señal principal de TV Azteca
+TV Chile,Chile,General / Internacional,https://iptv-org.github.io/iptv/countries/cl.m3u,Señal internacional de TVN Chile
+Latina Televisión,Perú,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/pe.m3u,Canal abierto popular de Perú
+América Televisión,Perú,General / Entretenimiento,https://iptv-org.github.io/iptv/countries/pe.m3u,Canal líder de audiencia en Perú
+Ecuavisa,Ecuador,General / Entretenimiento,https://iptv-org.github.io/iptv/regions/latam.m3u,Canal principal de Ecuador
+Cartoon Network Latinoamérica,Latam,Infantil / Animación,https://iptv-org.github.io/iptv/regions/latam.m3u,Series animadas y caricaturas clásicas y actuales
+Cartoonito Latinoamérica,Latam,Infantil / Preescolar,https://iptv-org.github.io/iptv/regions/latam.m3u,Programación infantil de Warner Bros. Discovery
+Discovery Kids,Latam,Infantil / Preescolar,https://iptv-org.github.io/iptv/regions/latam.m3u,Canal infantil líder en Latinoamérica
+Disney Channel Latinoamérica,Latam,Infantil / Juvenil,https://iptv-org.github.io/iptv/regions/latam.m3u,Series y películas familiares de Disney
+Disney Junior,Latam,Infantil / Preescolar,https://iptv-org.github.io/iptv/regions/latam.m3u,Contenido preescolar de Disney
+Nickelodeon Latinoamérica,Latam,Infantil / Juvenil,https://iptv-org.github.io/iptv/regions/latam.m3u,Animación y series juveniles
+Nick Jr.,Latam,Infantil / Preescolar,https://iptv-org.github.io/iptv/regions/latam.m3u,"Series preescolares (PAW Patrol, Peppa Pig)"
+Warner Channel,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Series de comedia, drama, superhéroes y películas"
+TNT Latinoamérica,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Películas taquilleras, premiaciones y eventos"
+TNT Series,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Maratones de series internacionales
+Space,Latam,Cine y Series / Acción,https://iptv-org.github.io/iptv/regions/latam.m3u,"Cine de acción, suspenso y eventos de combate"
+Cinemax,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Películas comerciales y de catálogo
+Star Channel,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Los Simpson, series y películas familiares"
+FX Latinoamérica,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Series y cine de acción y comedia
+Cinecanal,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Películas dobladas y subtituladas
+Sony Channel,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Series médicas, dramas y realities (Shark Tank)"
+AXN,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Series policiales, crimen e investigación"
+Universal TV,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Franquicias Chicago, La Ley y el Orden y cine"
+Studio Universal,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Películas clásicas y modernas de Hollywood
+Paramount Network,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Cine y series originales de Paramount
+Comedy Central Latinoamérica,Latam,Entretenimiento / Comedia,https://iptv-org.github.io/iptv/regions/latam.m3u,"Stand-up, sitcoms y animación adulta"
+Discovery Channel,Latam,Documentales / Cultura,https://iptv-org.github.io/iptv/regions/latam.m3u,"Ciencia, supervivencia, motor e ingeniería"
+Discovery Home & Health,Latam,Estilo de Vida,https://iptv-org.github.io/iptv/regions/latam.m3u,"Hogar, cocina, salud y remodelación"
+National Geographic,Latam,Documentales / Cultura,https://iptv-org.github.io/iptv/regions/latam.m3u,"Naturaleza, historia, ciencia y exploración"
+History Channel,Latam,Documentales / Cultura,https://iptv-org.github.io/iptv/regions/latam.m3u,"Historia, misterios y programas de colección"
+Animal Planet,Latam,Documentales / Naturaleza,https://iptv-org.github.io/iptv/regions/latam.m3u,Fauna silvestre y mundo animal
+Nickelodeon HD,Latam,Infantil / Juvenil,https://iptv-org.github.io/iptv/regions/latam.m3u,Señal HD de Nickelodeon Latinoamérica
+Nicktoons Latinoamérica,Latam,Infantil / Animación,https://iptv-org.github.io/iptv/regions/latam.m3u,Caricaturas y series clásicas de Nickelodeon
+TeenNick Latinoamérica,Latam,Infantil / Juvenil,https://iptv-org.github.io/iptv/regions/latam.m3u,Series juveniles y comedias de Nickelodeon
+Disney XD Latinoamérica,Latam,Infantil / Juvenil,https://iptv-org.github.io/iptv/regions/latam.m3u,Animación y acción juvenil
+DreamWorks Channel Latinoamérica,Latam,Infantil / Animación,https://iptv-org.github.io/iptv/regions/latam.m3u,"Series animadas de DreamWorks (Shrek, Madagascar, Kung Fu Panda)"
+Tooncast,Latam,Infantil / Animación,https://iptv-org.github.io/iptv/regions/latam.m3u,Clásicos animados de Cartoon Network y Hanna-Barbera
+ESPN 5,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Eventos deportivos internacionales y ligas
+ESPN 6,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Señal adicional de eventos en vivo ESPN
+ESPN 7,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,Cobertura deportiva adicional ESPN
+ESPN Premium,Argentina / Latam,Deportes,https://iptv-org.github.io/iptv/countries/ar.m3u,Fútbol argentino en vivo y eventos especiales
+Fox Sports 2,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,"Deportes de motor, lucha libre y fútbol"
+Fox Sports 3,Latam,Deportes,https://iptv-org.github.io/iptv/regions/latam.m3u,"Automovilismo, ciclismo y eventos internacionales"
+beIN Sports en Español,Latam / US Hispanic,Deportes,https://iptv-org.github.io/iptv/languages/spa.m3u,Fútbol internacional y ligas europeas en español
+TUDN,México / Latam,Deportes,https://iptv-org.github.io/iptv/countries/mx.m3u,"Fútbol mexicano, selecciones y torneos CONCACAF"
+MTV Latinoamérica,Latam,Entretenimiento / Música,https://iptv-org.github.io/iptv/regions/latam.m3u,"Realities, música y cultura pop"
+A&E Latinoamérica,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,"Series policiales, docurealities y crimen real"
+Lifetime Latinoamérica,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Películas y series de drama y suspenso
+Golden,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Cine comercial y acción en español
+De Película,Latam,Cine y Series,https://iptv-org.github.io/iptv/regions/latam.m3u,Cine clásico y contemporáneo en español
+Cartoon Network Latin America,Latam,Infantil / Animación,,Animación y series infantiles
